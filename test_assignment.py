@@ -154,7 +154,7 @@ def test_no_cash_coupon():
 # Test free shipping flow
 def test_free_shipping():
     inputs = [99.99, "yes", 10, "yes", 10]
-    expected_output = "Subtotal.....$80.99\nTax..........$8.10\nShipping.....$0.00\nTotal........$85.85"
+    expected_output = "Subtotal.....$80.99\nTax..........$4.86\nShipping.....$0.00\nTotal........$85.85"
     with patch('builtins.input', side_effect=inputs):
         with patch('builtins.print') as mock_print:
             import assignment
